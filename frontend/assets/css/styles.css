@@ -1,0 +1,13 @@
+:root {
+  --dc-ink: #20352d;
+  --dc-green: #245c46;
+  --dc-cream: #f7f6f0;
+  --dc-muted: #6b7770;
+}
+body { background: var(--dc-cream); color: var(--dc-ink); min-height: 100vh; }
+.navbar-brand { color: var(--dc-green); font-weight: 800; letter-spacing: -.03em; }
+.eyebrow { color: var(--dc-green); text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; }
+.card { border-radius: 1rem; }
+.btn-primary { background: var(--dc-green); border-color: var(--dc-green); }
+.btn-primary:hover { background: #194533; border-color: #194533; }
+.text-secondary { color: var(--dc-muted) !important; }
